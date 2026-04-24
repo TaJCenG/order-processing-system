@@ -1,0 +1,45 @@
+
+# Compiled files
+
+target/
+
+*.class
+
+
+
+# IDE files
+
+.idea/
+
+*.iml
+
+.settings/
+
+.classpath
+
+.project
+
+.metadata/
+
+.springBeans
+
+.sts4-cache/
+
+
+
+# Logs
+
+*.log
+
+
+
+# Docker volumes (optional)
+
+volumes/
+
+
+
+# Environment variables
+
+.env
+
